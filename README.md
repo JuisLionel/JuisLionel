@@ -3,11 +3,11 @@
 <h1 align="center">Hi there! 👋<br>I'm Lionel Juis Gerardo 😺</h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=JuisLionel&label=PROFILE%20VIEWS&color=0e75b6&style=flat-square" alt="Profile views" />
   <a href="/"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.facebook.com/lionel.21065"><img src="https://img.shields.io/badge/FACEBOOK-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
   <a href="https://www.instagram.com/juislionel/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="mailto:JuisLionel@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/lionel-juis-gerardo-54bb1a449/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square" alt="LinkedIn" /></a>
 </p>
 
 ### About me
