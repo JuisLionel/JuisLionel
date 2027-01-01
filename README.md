@@ -17,7 +17,7 @@
 - 🌱 Always learning new tech and improving my skills every day
 - 🔧 Technologies I work with: HTML, CSS, JavaScript, React, Tailwind CSS, Node.js, PostgreSQL
 - 🌐 Check out my work: [Portfolio]()
-- ⚡ Fun fact: I love solving problems and seeing ideas come to life on screen!
+- ⚡ Fun fact: The very first "computer bug" was an actual moth
 
 ### Languages and Tools
 
