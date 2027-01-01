@@ -16,7 +16,7 @@
 
 - 🌱 Always learning new tech and improving my skills every day
 - 🔧 Technologies I work with: HTML, CSS, JavaScript, React, Tailwind CSS, Node.js, PostgreSQL
-- 🌐 Check out my work: [awi-portofolio.vercel.app](https://awi-portofolio.vercel.app/)
+- 🌐 Check out my work: [Portfolio]()
 - ⚡ Fun fact: I love solving problems and seeing ideas come to life on screen!
 
 ### Languages and Tools
